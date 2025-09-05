@@ -1,4 +1,4 @@
-package com.crovvnkingofsurvival
+package com.crovvn.king.of.survival
 
 import android.app.Application
 import com.facebook.react.PackageList

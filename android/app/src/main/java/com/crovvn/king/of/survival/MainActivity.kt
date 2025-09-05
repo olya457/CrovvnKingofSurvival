@@ -1,4 +1,4 @@
-package com.crovvnkingofsurvival
+package com.crovvn.king.of.survival
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
