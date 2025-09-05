@@ -1,19 +1,19 @@
 workflows:
   sample-workflow:
-    name: Tales of the Magic Panda
+    name: Crovvn King of Survival
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: Tales of the Magic Panda
+      app_store_connect: Crovvn King of Survival
     environment:
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.alsesfhhea.gicfanrda
+        bundle_identifier: com.xvfovvnidn.dgofurvival
       vars:
-        APP_STORE_APPLE_ID: 6751820776
-        BUNDLE_ID: 'com.alsesfhhea.gicfanrda'
-        XCODE_WORKSPACE: 'TalesOfTheMagicPanda.xcworkspace'
-        XCODE_SCHEME: 'TalesOfTheMagicPanda'
+        APP_STORE_APPLE_ID: 6752038808
+        BUNDLE_ID: 'com.xvfovvnidn.dgofurvival'
+        XCODE_WORKSPACE: 'CrovvnKingofSurvival.xcworkspace'
+        XCODE_SCHEME: 'CrovvnKingofSurvival'
     scripts:
       - name: Install node modules
         script: |
@@ -50,4 +50,4 @@ workflows:
       app_store_connect:
         auth: integration
         submit_to_app_store: true
-        copyright: Cadence Semeet
+        copyright: Tavion Opyray
